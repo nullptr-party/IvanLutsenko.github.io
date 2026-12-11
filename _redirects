@@ -1,0 +1,4 @@
+# Old domain (served by a separate Netlify site built from this repo) moves to lutsenko.dev.
+# Search Console verification file must stay reachable on the old host, so it goes first.
+https://ivan.nullptr.party/google30cbb34ab6d9dcc3.html  /google30cbb34ab6d9dcc3.html  200!
+https://ivan.nullptr.party/*  https://lutsenko.dev/:splat  301!
