@@ -1,0 +1,89 @@
+{
+  "name": "capoeira",
+  "title": "Капоэйра",
+  "built": "2026-12-11T10:08:41+00:00",
+  "craft": "1.0.0",
+  "source": {
+    "commit": "98ab0ac4794e8b840480218b3e9edadda6fd7276",
+    "dirty": false
+  },
+  "pages": null,
+  "files": {
+    "base.css": {
+      "bytes": 17852,
+      "sha256": "d7fe5e337a81846a62857ece27d3f0cc90010c05a05d3c037cf2e584b2195ec3"
+    },
+    "code-highlight.js": {
+      "bytes": 2638,
+      "sha256": "454112f359a8d3afee6b794b2baa00efb618a02cbe58727ce7a614d9dc14f25f"
+    },
+    "deck-theme.css": {
+      "bytes": 11479,
+      "sha256": "2b704062cba75a7bcb97d3ed879e9a13eecc2ad2e040de5d33c6e67c367cd8c2"
+    },
+    "deck.js": {
+      "bytes": 38325,
+      "sha256": "2f3c9aa1fa0ec0a3aa2827e042776fddb56e836b06f9eb388722a9b14bf0ae79"
+    },
+    "favicon.svg": {
+      "bytes": 542,
+      "sha256": "85678ee1a0d8464678a3e2162f4badf7c480d7f18d1051a84df9e32384f6e74c"
+    },
+    "fonts/geologica-cyrillic.woff2": {
+      "bytes": 16428,
+      "sha256": "a7dc739efa0c2d4066164b40b15276440978d8efb6003b5f10a6b9c3e5c1cd30"
+    },
+    "fonts/geologica-latin.woff2": {
+      "bytes": 24944,
+      "sha256": "b14f1edee95a57f8782d505232e54584c80c673acbd25a0e7c6366332977b47d"
+    },
+    "fonts/onest-cyrillic.woff2": {
+      "bytes": 14228,
+      "sha256": "37bc16874135c16134679b1db25b87fe80eb9fcd4ef3666af7c531bfde204fe2"
+    },
+    "fonts/onest-latin.woff2": {
+      "bytes": 32236,
+      "sha256": "67849bcc11e02177442da14ad954bfe1cc709553dad137b5003449b303e83fc3"
+    },
+    "fonts/rubik-normal-400-800-cyrillic.woff2": {
+      "bytes": 15108,
+      "sha256": "963fc62d2cf3e59e6f338db71b85b5ea86dd009fff859116d51a31a9b98d1d30"
+    },
+    "fonts/rubik-normal-400-800-latin.woff2": {
+      "bytes": 35324,
+      "sha256": "99ec7ccb40cf143f977c893649deece6cc2dcc7c0ff82ebf84b6584090f207ea"
+    },
+    "index.html": {
+      "bytes": 9111,
+      "sha256": "a912b1aa71fdf1170062aea1776e9ef0225422843764f470786070ac010fb849"
+    },
+    "media/rugendas.jpg": {
+      "bytes": 699781,
+      "sha256": "69987ee8dd65c2713bf8debdba3d5f0914e2a0b3b1acb253fb6a86484cf0346c"
+    },
+    "media/video-poster.jpg": {
+      "bytes": 281200,
+      "sha256": "c29a595be28371ff098e9cbdf3976b015de3b35c8387dbbc434509628413aa0b"
+    },
+    "media.js": {
+      "bytes": 13613,
+      "sha256": "2571c68ab8fb762833615c8b03730d9117f77556ec2203ea56c67d22178b739f"
+    },
+    "slides.css": {
+      "bytes": 70434,
+      "sha256": "aacf07a92d3504a802e3801e74597210c9f7e8fd0e12a41089981ebe3946610d"
+    },
+    "tokens.css": {
+      "bytes": 11525,
+      "sha256": "a47aa4a7990242b0b22c84c8f7aa8481eaa15354706163359029d67a8cc303db"
+    },
+    "vendor/highlight.min.js": {
+      "bytes": 121727,
+      "sha256": "837a6fa5b0c736b52bbde2b2b6190f305da3fc9ed41681db5321507057b5c846"
+    },
+    "yt.js": {
+      "bytes": 1679,
+      "sha256": "55fb842a4021de82617dbcac2b623e66ab053bd6cce4098fbdc7e24f8bfe5e23"
+    }
+  }
+}
