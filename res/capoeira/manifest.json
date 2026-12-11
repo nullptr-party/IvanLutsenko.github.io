@@ -1,11 +1,11 @@
 {
   "name": "capoeira",
   "title": "Капоэйра",
-  "built": "2026-12-11T10:08:41+00:00",
+  "built": "2026-12-11T10:16:55+00:00",
   "craft": "1.0.0",
   "source": {
     "commit": "98ab0ac4794e8b840480218b3e9edadda6fd7276",
-    "dirty": false
+    "dirty": true
   },
   "pages": null,
   "files": {
@@ -18,8 +18,8 @@
       "sha256": "454112f359a8d3afee6b794b2baa00efb618a02cbe58727ce7a614d9dc14f25f"
     },
     "deck-theme.css": {
-      "bytes": 11479,
-      "sha256": "2b704062cba75a7bcb97d3ed879e9a13eecc2ad2e040de5d33c6e67c367cd8c2"
+      "bytes": 11757,
+      "sha256": "ea101cdddc6da4acb66d6e57791ec76f173bc2bc6ae42f6e7eff63c8f478a650"
     },
     "deck.js": {
       "bytes": 38325,
@@ -55,7 +55,7 @@
     },
     "index.html": {
       "bytes": 9111,
-      "sha256": "a912b1aa71fdf1170062aea1776e9ef0225422843764f470786070ac010fb849"
+      "sha256": "e2761b7ead4cdd0166f2442fa739ede67e240d3957cbac4d5bdb87ba4e0c5c66"
     },
     "media/rugendas.jpg": {
       "bytes": 699781,
