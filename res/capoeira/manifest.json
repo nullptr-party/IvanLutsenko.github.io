@@ -1,11 +1,11 @@
 {
   "name": "capoeira",
   "title": "Капоэйра",
-  "built": "2026-12-11T10:16:55+00:00",
+  "built": "2026-12-11T11:08:52+00:00",
   "craft": "1.0.0",
   "source": {
-    "commit": "98ab0ac4794e8b840480218b3e9edadda6fd7276",
-    "dirty": true
+    "commit": "4170154c57ec43132ba73f26b92f6f395e354cbe",
+    "dirty": false
   },
   "pages": null,
   "files": {
@@ -18,8 +18,8 @@
       "sha256": "454112f359a8d3afee6b794b2baa00efb618a02cbe58727ce7a614d9dc14f25f"
     },
     "deck-theme.css": {
-      "bytes": 11757,
-      "sha256": "ea101cdddc6da4acb66d6e57791ec76f173bc2bc6ae42f6e7eff63c8f478a650"
+      "bytes": 35241,
+      "sha256": "4e1e4105db4a065f713b2d1748bb760e9a20739e538757aa6646d624c4b3e9c3"
     },
     "deck.js": {
       "bytes": 38325,
@@ -54,8 +54,8 @@
       "sha256": "99ec7ccb40cf143f977c893649deece6cc2dcc7c0ff82ebf84b6584090f207ea"
     },
     "index.html": {
-      "bytes": 9111,
-      "sha256": "e2761b7ead4cdd0166f2442fa739ede67e240d3957cbac4d5bdb87ba4e0c5c66"
+      "bytes": 9163,
+      "sha256": "e11e328c824fbd2b7bc07df901e45b2cd72ecfa241452d9ad83c62fa4d8cd524"
     },
     "media/rugendas.jpg": {
       "bytes": 699781,
